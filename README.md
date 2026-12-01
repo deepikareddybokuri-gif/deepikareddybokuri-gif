@@ -10,11 +10,13 @@ I build Python backends for AI applications: RAG systems, LLM APIs and machine-l
 
 ### 🚀 Featured projects
 
-| Project | What it does | Tech | Status |
-|---|---|---|---|
-| [**DocuChat**](https://github.com/deepikareddybokuri-gif/docuchat) | Chat with your PDFs: a RAG backend that answers questions with page-number sources | Python · FastAPI · scikit-learn · OpenAI API · pytest | ✅ v1 complete |
-| **SmartPredict** | Predictive maintenance: predicts machine failures from sensor data | Python · scikit-learn · pandas · Streamlit | 🔨 In progress |
-| **VisionInspect** | Detects manufacturing defects in product images with a CNN | Python · PyTorch · computer vision | 📅 Planned |
+| Project | Highlights | Tech |
+|---|---|---|
+| 📄 [**DocuChat**](https://github.com/deepikareddybokuri-gif/docuchat) | **RAG backend**: upload a PDF, ask questions, get answers with page-number sources. REST API with `/upload` and `/ask` endpoints | Python · FastAPI · scikit-learn · OpenAI API · pytest |
+| 🛠️ [**SmartPredict**](https://github.com/deepikareddybokuri-gif/smartpredict) | **Predictive maintenance**: predicts machine failures from sensor data. Random Forest **catches 88% of failures** (ROC-AUC 0.97) thanks to physics-based features and recall-focused threshold tuning | Python · scikit-learn · pandas · Streamlit |
+| 🔍 [**VisionInspect**](https://github.com/deepikareddybokuri-gif/visioninspect) | **Visual quality inspection**: a PyTorch CNN that detects scratches, spots and cracks on metal surfaces with **98.9% test accuracy** using only ~24k parameters | Python · PyTorch · computer vision · Streamlit |
+
+All projects include automated tests that run on every push (GitHub Actions).
 
 ---
 
@@ -24,7 +26,7 @@ I build Python backends for AI applications: RAG systems, LLM APIs and machine-l
 
 **AI / ML:** ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?logo=openai&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6E40C9)
 
-**Backend & Cloud:** ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+**Backend & Cloud:** ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 
 ---
 
@@ -40,7 +42,7 @@ All verified on [Credly](https://www.credly.com/users/deepika-bokuri).
 ---
 
 ### 🌍 Languages
-English (fluent) · Hindi (conversational) · German (A1, learning A2)
+English (fluent) · Hindi (conversational) · German (A1)
 
 ### 📫 Contact
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepika-bokuri-221523453)
